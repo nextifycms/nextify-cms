@@ -1,0 +1,17 @@
+# BEGIN Nextify Permalinks
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+
+# Preserve admin, internal and static paths.
+RewriteRule ^(?:nx-admin|nx-content|nx-includes|playground)(?:/|$) - [L]
+RewriteRule ^index\.php$ - [L]
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Native frontend resolves posts, pages, taxonomies and all public CPTs.
+# Keep this rule active even when standard post permalinks are plain.
+RewriteRule . index.php [L]
+</IfModule>
+# END Nextify Permalinks
