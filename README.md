@@ -2,7 +2,7 @@
 
 All notable changes to Nextify CMS are documented in this file.
 
-## [Unreleased]
+## [Released]
 
 ### Added
 - Permission-checked Command Palette instructions for native settings, direct site messages, navigation and AI interpretation of supported actions across languages.
